@@ -2,7 +2,7 @@
 
 The owner is a young entrepreneur based in Sitges (Barcelona). They find local businesses with no website, build one, and phone the business to sell it. Calls are in **Spanish**.
 
-**Daily job:** at least 10 verified, never-repeated leads in `leads\leads-YYYY-MM-DD.xlsx`. Niche does not matter. Follow the **`daily-leads`** skill (`.claude\skills\daily-leads\SKILL.md`); it holds the search, verification and no-duplicate rules.
+**Daily job:** at least 10 verified, never-repeated leads in `leads/leads-YYYY-MM-DD.xlsx`. Niche does not matter. Follow the **`daily-leads`** skill (`.claude/skills/daily-leads/SKILL.md`); it holds the search, verification and no-duplicate rules.
 
 ## Call script (DRAFT - replace with your own words)
 **Apertura:** "Hola, buenos días. Soy [nombre], de Sitges. ¿Hablo con la persona que lleva [negocio]? Es un minuto."
