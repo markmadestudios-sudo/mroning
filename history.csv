@@ -1,0 +1,21 @@
+date,name,town,phone,result,reason
+2026-12-15,Michi Pet Boutique,Sitges,671 22 90 34,accepted,
+2026-12-15,Corte & Cambio peluquería y estética,Sant Pere de Ribes,656 85 09 42,accepted,
+2026-12-15,Pneumàtics Suriol,Vilanova i la Geltrú,938 93 16 29,accepted,
+2026-12-15,GDO Automoció,Vilanova i la Geltrú,649 56 42 84,accepted,
+2026-12-15,Autotaller JMR 2000,Sant Pere de Ribes,938 96 22 36,accepted,
+2026-12-15,Olmo Motos,Vilanova i la Geltrú,931 81 97 39,accepted,
+2026-12-15,Estetic Estil,Vilanova i la Geltrú,938 16 02 07,accepted,
+2026-12-15,Quirogarraf Ribes,Sant Pere de Ribes,662 92 36 22,accepted,
+2026-12-15,Peluquería Canina Nessa,Sant Pere de Ribes,931 67 51 55,accepted,
+2026-12-15,Exclusives Perco,Sitges,938 11 49 89,accepted,
+2026-12-15,Electricitat J. Suñé SL,Vilanova i la Geltrú,938 15 33 27,accepted,
+2026-12-15,New Bucles,Vilanova i la Geltrú,931 38 37 43,accepted,
+2026-12-15,Mimos by Berta,Vilanova i la Geltrú,611 84 94 63,accepted,
+2026-12-15,BLB Barber Studio,Vilanova i la Geltrú,605 22 95 49,rejected,"blbstudio.com exists but would not load, owner unknown"
+2026-12-15,Peluts Mimats,Vilanova i la Geltrú,683 65 00 87,rejected,masquepiensos.es has the same trading name
+2026-12-15,Imperfect Hair Beauty & Lounge,Sitges,661 33 73 64,rejected,Instagram bio links imperfectsalon.com
+2026-12-15,Electro Garraf,Sant Pere de Ribes,617 68 40 78,rejected,Facebook lists electrogarraf.com (does not load)
+2026-12-15,Fontan Ruby,Sant Pere de Ribes,938 96 31 50,rejected,Instagram links an old business.site page
+2026-12-15,Autoplamec,Sant Pere de Ribes,938 14 85 58,rejected,Instagram bio could not be read
+2026-12-15,Jairo GM Style,Vilanova i la Geltrú,931 70 91 11,rejected,Instagram bio could not be read
